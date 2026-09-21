@@ -84,15 +84,15 @@ maintained.
   income ($105,192) and per capita income ($65,304), both in 2024
   dollars. States facts only — no conclusion drawn.
 
-See [`wiki/sources/`](sources/README.md) for the full category.
+See [`wiki/sources/`](sources/) for the full category.
 
 ## Entities
 
-No entries yet. See [`wiki/entities/`](entities/README.md).
+No entries yet. See [`wiki/entities/`](entities/).
 
 ## Concepts
 
-No entries yet. See [`wiki/concepts/`](concepts/README.md).
+No entries yet. See [`wiki/concepts/`](concepts/).
 
 ## Analyses
 
@@ -118,7 +118,7 @@ No entries yet. See [`wiki/concepts/`](concepts/README.md).
   pros/cons analysis. Contains one AI-generated conclusion (the
   characteristics list), approved, no review needed.
 
-See [`wiki/analyses/`](analyses/README.md) for the full category.
+See [`wiki/analyses/`](analyses/) for the full category.
 
 ## Customer engagement
 

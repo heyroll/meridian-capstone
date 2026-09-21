@@ -496,6 +496,24 @@ caveat) unchanged, per the user's explicit instruction to maintain it.
 Updated the Analyses section of `wiki/index.md` to reflect the
 approval.
 
+## [2026-09-20] edit | Fixed category folder links to open the GitHub directory view
+
+At the user's request, after they found that clicking a category link
+like `wiki/analyses/` on GitHub opened that folder's bare `README.md`
+file instead of a directory listing: changed every markdown link that
+pointed directly at a category `README.md` (`wiki/sources/`,
+`wiki/entities/`, `wiki/concepts/`, `wiki/analyses/`) to instead point
+at the folder itself (e.g. `sources/` instead of `sources/README.md`).
+On GitHub, a link to a folder path opens that folder's tree view — the
+file listing with the README rendered underneath — rather than jumping
+straight to the README alone. Updated all occurrences in
+`wiki/SCHEMA.md`, `wiki/index.md`, and
+`wiki/sources/census-quickfacts-pasadena-population-income-2026.md`.
+Left the corresponding links in
+`docs/superpowers/specs/2026-09-16-research-wiki-design.md` unchanged,
+since that file is a frozen historical record of an approved design,
+not a live wiki page.
+
 ## [2026-09-20] edit | Converted all analysis-page citations to parenthetical style
 
 At the user's request, established that citations on analysis pages

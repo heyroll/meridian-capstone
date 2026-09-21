@@ -11,13 +11,13 @@ is written for Dana Okafor, her colleagues, and any successor who might
 need to get up to speed without shared context — pages use full sentences
 and explicit reasoning, and state their source inline.
 
-- [`wiki/sources/`](sources/README.md) — one summary page per ingested
+- [`wiki/sources/`](sources/) — one summary page per ingested
   public source.
-- [`wiki/entities/`](entities/README.md) — pages on people and
+- [`wiki/entities/`](entities/) — pages on people and
   organizations.
-- [`wiki/concepts/`](concepts/README.md) — pages on ideas and patterns
+- [`wiki/concepts/`](concepts/) — pages on ideas and patterns
   relevant to the analysis.
-- [`wiki/analyses/`](analyses/README.md) — synthesized comparisons and
+- [`wiki/analyses/`](analyses/) — synthesized comparisons and
   conclusions.
 - [`wiki/customer-engagement/history.md`](customer-engagement/history.md)
   — a running, dated log of meetings, calls, emails, directives, and
@@ -38,7 +38,7 @@ When a new public source is added to [`raw/`](../raw/):
 
 1. Read it and discuss the key takeaways with the user before writing
    anything.
-2. Write a summary page in [`wiki/sources/`](sources/README.md).
+2. Write a summary page in [`wiki/sources/`](sources/).
 3. Update any related entity, concept, or analysis pages the source
    touches.
 4. Add or update the corresponding entries in [`wiki/index.md`](index.md).
@@ -72,7 +72,7 @@ When asked a question against the wiki:
      conclusion rejected today may turn out to have been right once more
      evidence exists.
 5. If the user decides the answer as a whole is worth keeping as its own
-   page, file it (typically under [`wiki/analyses/`](analyses/README.md))
+   page, file it (typically under [`wiki/analyses/`](analyses/))
    with its citations, and add it to [`wiki/index.md`](index.md) and
    [`wiki/log.md`](log.md) — only when the user asks for it to be filed,
    not automatically.

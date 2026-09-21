@@ -34,7 +34,7 @@ five-year window.
 
 This section states that pattern only. No conclusion is drawn here about
 its cause or its implications for Meridian's Pasadena decision — see
-[`wiki/analyses/`](../analyses/README.md) if and when that analysis gets
+[`wiki/analyses/`](../analyses/) if and when that analysis gets
 filed separately.
 
 ## Income
@@ -48,5 +48,5 @@ filed separately.
 
 This section states these two figures only. No conclusion is drawn here
 about their implications for Meridian's Pasadena decision — see
-[`wiki/analyses/`](../analyses/README.md) if and when that analysis gets
+[`wiki/analyses/`](../analyses/) if and when that analysis gets
 filed separately.
