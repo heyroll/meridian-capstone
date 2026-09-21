@@ -50,7 +50,11 @@ When asked a question against the wiki:
 
 1. Read [`wiki/index.md`](index.md) to find the relevant pages.
 2. Synthesize an answer from those pages, citing the source page (or
-   original URL) for every claim.
+   original URL) for every claim. On analysis pages specifically,
+   citations are parenthetical — `(text)` with the link text set to a
+   user-friendly source title, linking to the original external URL
+   rather than the internal wiki source page — not inline as a bare
+   `[text](url)` link embedded in the sentence.
 3. Label any conclusion that isn't directly stated in a source as a
    conclusion added by whoever synthesized it (e.g. "AI-generated
    conclusion, not stated in the source" or "Rolland's conclusion, not

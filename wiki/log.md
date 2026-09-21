@@ -438,3 +438,104 @@ the **NEEDS REVIEW** mark, keeping the conclusion text itself unchanged
 as accepted content. Removed the corresponding "Contains one
 AI-generated conclusion marked NEEDS REVIEW" note from that source's
 entry under the Industry Trends subheading of `wiki/index.md`.
+
+## [2026-09-20] query | Where specialty grocers are opening
+
+Answered the user's question ("What do our sources say about where
+specialty grocers are opening? Cite the source for each claim. If you
+add a conclusion the sources don't state, label it as your own.") by
+synthesizing across five existing source pages: the two Sprouts
+Pasadena/Highland Park sources, JLL's Grocery Tracker, the ICSC
+article, and the Amazon Fresh California closures source. Covered
+Sprouts' two pending/confirmed Pasadena-area locations (Hill Avenue,
+Highland Park) plus 2024 national new-store data for Sprouts, Aldi,
+Publix, H-E-B, Trader Joe's, The Fresh Market, and Amazon Fresh, and
+Gelson's smaller-footprint micromarket format. Included one
+AI-generated conclusion, not stated in any source, on the mixed net
+signal for Meridian's Pasadena decision (Sprouts expanding into
+Pasadena while Amazon Fresh has closed its only Pasadena store); the
+user approved this conclusion without requiring the standard NEEDS
+REVIEW hold. At the user's request, filed the full answer as
+`wiki/analyses/where-specialty-grocers-are-opening-2026.md` — the
+wiki's first analysis page — with inline citations converted to links
+to each original external source (rather than the internal wiki source
+pages) using user-friendly link text, and the original question posted
+verbatim at the top of the page. Added the new page to the Analyses
+section of `wiki/index.md`.
+
+## [2026-09-20] analysis | Should Meridian open its next store in Pasadena? Pros and cons
+
+At the user's request, created
+`wiki/analyses/pasadena-store-pros-and-cons-2026.md`, a pros-and-cons
+analysis drawing on every source page in the wiki to date: the two
+Sprouts Pasadena/Highland Park sources, the Pavilions closure, the
+Amazon Fresh California closures source and its Yelp/LoopNet
+follow-ons, JLL's Grocery Tracker, the ICSC article, the FMI press
+release, the Grocery Dive article, and the Census population/income
+page. Followed the same format as
+`wiki/analyses/where-specialty-grocers-are-opening-2026.md`: the user's
+prompt posted verbatim at the top, and inline citations linking to each
+original external source with user-friendly link text. Both the Pros
+and Cons sections carry an AI-generated-conclusions disclaimer marked
+**NEEDS REVIEW**, since no source in the wiki actually argues for or
+against Meridian opening in Pasadena — every bullet is the agent's own
+inference connecting cited facts into an argument, pending the user's
+review. Added the new page to the Analyses section of `wiki/index.md`.
+
+## [2026-09-20] edit | Reformatted the real-estate bullet and approved both conclusions on the Pasadena pros/cons page
+
+At the user's request, edited
+`wiki/analyses/pasadena-store-pros-and-cons-2026.md`: restructured the
+first Pros bullet ("Two vacant, grocery-format-anchored real estate
+sites...") into indented sub-bullets, one per closure location (Amazon
+Fresh, Pavilions), with citations moved into parentheses; and approved
+the AI-generated conclusions in both the Pros and Cons sections,
+removing the **NEEDS REVIEW** mark from each section's disclaimer while
+keeping the disclaimer text itself (the "not stated in any source"
+caveat) unchanged, per the user's explicit instruction to maintain it.
+Updated the Analyses section of `wiki/index.md` to reflect the
+approval.
+
+## [2026-09-20] edit | Converted all analysis-page citations to parenthetical style
+
+At the user's request, established that citations on analysis pages
+should be parenthetical (`(text)`, linking to the original external
+source with user-friendly link text) rather than inline `[text](url)`
+links embedded directly in the sentence. Converted every remaining
+inline citation to this style in both existing analysis pages,
+`wiki/analyses/where-specialty-grocers-are-opening-2026.md` and
+`wiki/analyses/pasadena-store-pros-and-cons-2026.md` (the latter's
+first Pros bullet was already parenthetical from a prior edit). No
+other content changed. Added a note to the query/answer procedure in
+`wiki/SCHEMA.md` recording this as the standing citation convention for
+analysis pages going forward.
+
+## [2026-09-20] analysis | Where should Meridian open next if not Pasadena?
+
+Answered the user's question ("Assuming that Pasadena were no longer an
+option, where is it most advantageous for Meridian to open their next
+shop," in two parts: a specific location, and location characteristics
+with no specific place) by synthesizing across the wiki's existing
+sources. Part 1 shortlists twelve candidate cities, drawn from the
+Amazon Fresh California closures source and filtered to Meridian's
+three-county operating footprint per `raw/client-brief.md`, while
+explicitly noting the wiki lacks the city-level comparative data to
+pick a single winner among them (unlike the Pasadena-specific sources).
+Part 2 lists ideal-location characteristics synthesized from the
+Pasadena pros/cons analysis, marked as one AI-generated conclusion,
+**NEEDS REVIEW**, since no source states these as Meridian's actual
+site criteria. At the user's request, filed the verbatim answer as
+`wiki/analyses/alternative-location-if-not-pasadena-2026.md`, following
+the established analysis-page format (question posted verbatim at top,
+parenthetical citations to original external sources). Added the new
+page to the Analyses section of `wiki/index.md`.
+
+## [2026-09-20] edit | Approved the NEEDS REVIEW conclusion on the alternative-location analysis page
+
+At the user's request, approved the AI-generated conclusion (the
+ideal-location characteristics list) in
+`wiki/analyses/alternative-location-if-not-pasadena-2026.md`: removed
+the **NEEDS REVIEW** mark, keeping the disclaimer text itself (the "not
+stated in any source" caveat) and the list unchanged as accepted
+content. Updated the Analyses section of `wiki/index.md` to reflect the
+approval.

@@ -96,7 +96,29 @@ No entries yet. See [`wiki/concepts/`](concepts/README.md).
 
 ## Analyses
 
-No entries yet. See [`wiki/analyses/`](analyses/README.md).
+- [Where Specialty Grocers Are Opening](analyses/where-specialty-grocers-are-opening-2026.md)
+  — a synthesized answer, citing the Sprouts Pasadena/Highland Park
+  sources, the Sprouts Hill Avenue confirmation, JLL's Grocery Tracker,
+  the ICSC article, and the Amazon Fresh California closures source, on
+  where specialty grocers are opening both in Pasadena specifically and
+  nationally. Includes one AI-generated conclusion (approved, no review
+  needed) on the mixed net signal for Meridian's Pasadena decision.
+- [Should Meridian Open Its Next Store in Pasadena? Pros and Cons](analyses/pasadena-store-pros-and-cons-2026.md)
+  — a pros-and-cons synthesis drawing on every source page in the wiki
+  to date: available Pasadena real estate, the Sprouts and Pavilions
+  signals, national specialty-grocer and prepared-foods trends, and
+  Pasadena's income and population data. Contains AI-generated
+  conclusions on both sides (approved, no review needed).
+- [Where Should Meridian Open Next If Not Pasadena?](analyses/alternative-location-if-not-pasadena-2026.md)
+  — a two-part answer: a source-grounded shortlist of twelve candidate
+  cities (within Meridian's LA/Orange/Ventura footprint) drawn from the
+  Amazon Fresh California closures list, with an explicit note that the
+  wiki lacks city-level data to pick a single winner among them; and a
+  list of ideal-location characteristics synthesized from the Pasadena
+  pros/cons analysis. Contains one AI-generated conclusion (the
+  characteristics list), approved, no review needed.
+
+See [`wiki/analyses/`](analyses/README.md) for the full category.
 
 ## Customer engagement
 
